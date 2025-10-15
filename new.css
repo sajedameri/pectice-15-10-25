@@ -1,0 +1,45 @@
+
+    /* Reset default margin/padding */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* Navbar container */
+    .navbar {
+      display: flex;
+      justify-content: space-between; /* Logo left, menu right */
+      align-items: center;
+      background-color: #a47a7a;
+      padding: 0 20px;
+    }
+
+    /* Logo section */
+    .navbar .logo img {
+      height: 50px;
+      padding-top: 5px;
+    }
+
+    /* Menu section */
+    .navbar ul {
+      list-style-type: none;
+      display: flex;
+      font-size: 25px;
+      gap: 20px;
+    }
+
+    .navbar ul li a {
+      display: block;
+      padding: 14px 16px;
+      color: white;
+      text-decoration: none;
+      text-align: center;
+      transition: background-color 0.3s;
+    }
+
+    .navbar ul li a:hover {
+      background-color: #eb4343;
+      width: 100%; 
+    }
+ 
